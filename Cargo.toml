@@ -1,0 +1,18 @@
+[package]
+name = "SigmaOS-findutils"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "File search and argument batching: find, xargs, locate"
+
+[lib]
+name = "sigmaos_find"
+path = "src/lib.rs"
+
+[[bin]]
+name = "sigmaos-find"
+path = "src/main.rs"
+
+[dependencies]
+
+[workspace]

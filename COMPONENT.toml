@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-findutils"
+tier = 3
+stability = "beta"
+language = "rust"
+description = "File search and argument batching: find, xargs, locate"
+upstream = []
+
+[contract]
+provides = ["sigmaos-find","sigmaos-xargs","sigmaos-locate"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "runtime integration"
