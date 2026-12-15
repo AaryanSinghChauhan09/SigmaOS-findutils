@@ -11,9 +11,7 @@ use std::process::{Command, ExitCode};
 
 use sigmaos_find::{batch_args, find, locate_index, locate_query, parse_expr};
 
-fn usage() -> ! {
-    eprintln!(
-        "usage:\n\
+const USAGE: &str = "usage:\n\
          \x20 sigmaos-find <path>... [predicate...]   find files\n\
          \x20   predicates: -name P -iname P -type f|d|l -size [+|-]N\n\
          \x20               -mtime [+|-]N -empty -not P -a\n\
@@ -21,9 +19,16 @@ fn usage() -> ! {
          \x20   options: -n N (max args, default 128) -0 (NUL input) -I{{}} replace\n\
          \x20 sigmaos-locate <needle>                   query locate db\n\
          \x20 sigmaos-updatedb <path>...                rebuild locate db\n\
-         \x20 locate db: $SIGMAOS_LOCATE_DB or ~/.local/state/sigmaos/locate.db"
-    );
+         \x20 locate db: $SIGMAOS_LOCATE_DB or ~/.local/state/sigmaos/locate.db";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn locate_db_path() -> PathBuf {
@@ -272,7 +277,7 @@ fn main() -> ExitCode {
         "xargs" | "sigmaos-xargs" => run_xargs(rest),
         "locate" | "sigmaos-locate" => run_locate(rest),
         "updatedb" | "sigmaos-updatedb" => run_updatedb(rest),
-        "-h" | "--help" | "help" => usage(),
+        "-h" | "--help" | "help" => help(),
         other => {
             eprintln!("sigmaos-findutils: unknown subcommand {other}");
             usage();
