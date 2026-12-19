@@ -1,6 +1,6 @@
 ---
 name: sigmaos-findutils-maintenance
-description: Maintain SigmaOS-findutils (system): File search and argument batching: find, xargs, locate
+description: "Maintain SigmaOS-findutils (system): File search and argument batching: find, xargs, locate"
 ---
 
 # SigmaOS-findutils Maintenance & Parity Skill
