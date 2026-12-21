@@ -1,12 +1,11 @@
 # Changelog
 
-All notable changes to `SigmaOS-findutils` are documented in this file.
+## Unreleased
 
-The format is based on Keep a Changelog, and this project adheres to
-Semantic Versioning for its component contract.
+### Fixed
 
-## [Unreleased]
+- --help prints usage to stdout and exits 0 (2026-12-15, `5036792`)
 
-### Added
+### Changed
 
-- Initial SigmaOS component implementation: File search and argument batching: find, xargs, locate.
+- find/xargs/locate: predicate parser, batching, locate db (2026-12-08, `791e983`)
