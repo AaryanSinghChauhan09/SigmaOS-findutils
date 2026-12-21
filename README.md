@@ -1,9 +1,51 @@
 # SigmaOS-findutils
 
-File search and argument batching: find, xargs, locate
+File discovery and argument-batching tools for SigmaOS — four small
+binaries in one crate covering `find`, `xargs`, `locate`, and
+`updatedb`.
 
-## Usage
+- **Category:** Base / POSIX tools
+- **Language:** Rust
+
+## Binaries
+
+| Binary | Purpose |
+|---|---|
+| `sigmaos-find` | `find`-style traversal with predicates |
+| `sigmaos-xargs` | batch stdin lines into argv |
+| `sigmaos-locate` | query the locate database |
+| `sigmaos-updatedb` | rebuild the locate database |
+
+## CLI
+
+```
+sigmaos-find <path>... [predicate...]
+  predicates: -name P  -iname P  -type f|d|l  -size [+|-]N
+              -mtime [+|-]N  -empty  -not P  -a
+
+sigmaos-xargs [options] <cmd> [args...]
+  options: -n N (max args, default 128)  -0 (NUL input)  -I{{}} replace
+
+sigmaos-locate <needle>
+sigmaos-updatedb <path>...
+```
+
+The locate database lives at `$SIGMAOS_LOCATE_DB` or
+`~/.local/state/sigmaos/locate.db`.
+
+## Build & Test
 
 ```sh
-sigmaos-find --help
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
 ```
+
+Part of the SigmaOS multi-repository component ecosystem.
+
+## See Also
+
+- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
+- [SigmaOS-coreutils](https://github.com/AaryanSinghChauhan09/SigmaOS-coreutils) — core text/file tools
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
