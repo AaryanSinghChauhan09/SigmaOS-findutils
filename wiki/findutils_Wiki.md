@@ -6,7 +6,7 @@ File search and argument batching: find, xargs, locate
 
 SigmaOS-findutils is a SigmaOS component. **Language:** rust · **Tier:** 3 · **Stability:** beta
 
-**Provides:** `sigmaos-find` `sigmaos-xargs` `sigmaos-locate`
+**Provides:** `sigmaos-find`, `sigmaos-xargs`, `sigmaos-locate`
 
 **Depends on:** (none)
 
