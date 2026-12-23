@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 2 source file(s), ~676 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: normalize provides formatting to generator convention (2026-12-22)
+- **Last commit:** chore(manifest): sync contract fields, test evidence, language (2026-12-23)
 - **Working tree:** clean
 
 ## Connection status
@@ -20,7 +20,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
-- **Provides:** sigmaos-find, sigmaos-xargs, sigmaos-locate
+- **Provides:** sigmaos-find, sigmaos-locate, sigmaos-updatedb, sigmaos-xargs
 - **Depends on:** —
 
 ## What's next
