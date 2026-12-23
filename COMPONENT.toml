@@ -8,7 +8,7 @@ license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
-provides = ["sigmaos-find","sigmaos-xargs","sigmaos-locate"]
+provides = ["sigmaos-find", "sigmaos-locate", "sigmaos-updatedb", "sigmaos-xargs"]
 depends_on = []
 
 [maturity]
