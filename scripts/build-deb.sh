@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: File search and argument batching: find, xargs, locate
- File search and argument batching: find, xargs, locate
+ SigmaOS component: File search and argument batching: find, xargs, locate
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
