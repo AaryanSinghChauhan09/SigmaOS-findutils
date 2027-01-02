@@ -1,6 +1,7 @@
 ## SigmaOS-findutils
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-findutils — Development Plan
 - [findutils_Wiki](findutils_Wiki.md) — SigmaOS-findutils Component Wiki
 
 ## Fleet
